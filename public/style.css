@@ -1,0 +1,23 @@
+#chat-window {
+    width: 500px;
+    height: 500px;
+    border: 2px solid gray;
+    padding: 10px;
+    margin-bottom: 10px;
+    overflow: scroll
+}
+
+.sender {
+    color: white;
+    background-color: blue;
+    border-radius: 10px 10px 0 10px;
+    text-align: right;
+    padding: 5px;
+}
+
+.receiver {
+    color: white;
+    background-color: red;
+    border-radius: 10px 10px 10px 0;
+    padding: 5px;
+}
